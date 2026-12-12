@@ -9,104 +9,194 @@
     content="Bekijk het portfolio van Anthony Van Heue, student aan hogeschool AP Antwerpen in de opleiding Systeem- en Netwerkbeheer" />
 
   <!-- <link rel="stylesheet" href="CSS/tailwind.css" /> -->
+  <style type="text/tailwindcss">
+    @custom-variant dark (&:where(.dark, .dark *));
+    html {
+      color-scheme: light;
+    }
+    html.dark {
+      color-scheme: dark;
+    }
+  </style>
+  <script defer src="js/portfolio.js"></script>
   <link rel="stylesheet" href="CSS/style.css" />
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <script defer src="js/portfolio.js"></script>
-  <link rel="icon" type="image/png" href="images/AI_LOGO.png" />
+  <link rel="icon" type="image/png" href="images/AVH_LOGO.png" />
 </head>
 
-<body class="min-h-screen bg-gray-900 bg-[url(images/Achtergrond-2.png)] bg-cover bg-center">
-  <header
-    class="mx-auto mb-6 flex w-full max-w-7xl flex-wrap items-center justify-between border-b border-gray-400 px-4 py-2">
-    <a href="index.html" class="w-20">
-      <img src="images/AI_LOGO.png" alt="Logo van Anthony Van Heue" />
-    </a>
+<body>
+  <header>
+    <div class="gap-y-4 md:gap-y-0 mx-auto mb-6 flex w-full max-w-7xl flex-wrap items-center justify-between py-2">
+      <a href="index.html"
+        class="w-20 rounded-lg bg-gray-100 hover:bg-gray-400 dark:bg-gray-900 hover:dark:bg-gray-800 ">
+        <img src="images/AVH_LOGO.webp" alt="Logo van Anthony Van Heue" />
+      </a>
 
-    <input type="checkbox" id="menu-knop" class="peer sr-only" />
+      <input type="checkbox" id="menu-knop" class="peer sr-only" />
 
-    <label for="menu-knop"
-      class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 font-bold text-white md:hidden">
-      ☰ Menu
-    </label>
+      <label for="menu-knop"
+        class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 font-bold text-white md:hidden">
+        ☰ Menu
+      </label>
 
-    <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
-      <ul class="flex flex-col gap-2 font-bold text-white md:flex-row">
-        <li>
-          <a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 hover:text-sky-400">Home</a>
-        </li>
-        <li>
-          <a href="portfolio.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 hover:text-sky-400">Portfolio</a>
-        </li>
-        <li>
-          <a href="contact.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 hover:text-sky-400">Contact</a>
-        </li>
-      </ul>
-    </nav>
+      <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+        <ul class="flex flex-col gap-2 font-bold text-white md:flex-row">
+          <li>
+            <a href="index.html"
+              class="block rounded-lg p-2 hover:bg-white hover:text-[#03588C] dark:hover:bg-gray-900 dark:hover:text-sky-400">Home</a>
+          </li>
+          <li class="group relative">
+
+            <input type="Checkbox" id="portfolio-knop" class="peer sr-only md:hidden">
+
+            <label for="portfolio-knop"
+              class="block cursor-pointer rounded-lg p-2 md:hidden bg-white text-[#03588C] hover:bg-gray-400 dark:hover:bg-gray-600 dark:bg-gray-900 dark:text-sky-400">
+              Portfolio ▾
+            </label>
+
+            <a href="portfolio.html" aria-current="page"
+              class="hidden md:block rounded-lg p-2 bg-white text-[#03588C] hover:bg-gray-400 dark:hover:bg-gray-600 dark:bg-gray-900 dark:text-sky-400">
+              Portfolio
+            </a>
+            <ul
+              class="hidden max-md:peer-checked:block md:group-hover:block md:group-focus-within:block md:absolute md:left-0 md:top-full md:z-10 min-w-56 rounded-lg bg-white/96 dark:bg-gray-700/96 p-1 text-[#023859] dark:text-white">
+              <li>
+                <a href="project-pc.html"
+                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
+                  PC</a>
+              </li>
+              <li>
+                <a href="project 2.html"
+                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
+                  2</a>
+              </li>
+              <li>
+                <a href="project 3.html"
+                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
+                  3</a>
+              </li>
+              <li>
+                <a href="project 4.html"
+                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
+                  4</a>
+              </li>
+              <li>
+                <a href="project 5.html"
+                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
+                  5</a>
+              </li>
+              <li>
+                <a href="project 6.html"
+                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
+                  6</a>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <a href="contact.html"
+              class="block rounded-lg p-2 hover:bg-white hover:text-[#03588C] dark:hover:bg-gray-900 dark:hover:text-sky-400">Contact</a>
+          </li>
+          <li>
+            <button id="modus-knop" type="button" aria-label="Wisselen tussen lichte en donkere modus"
+              class="inline-block rounded-lg p-2 hover:bg-gray-700">
+              <img src="images/maan-wit.png" alt="" width="24" height="24" class="block dark:hidden" />
+
+              <img src="images/zon-wit.png" alt="" width="24" height="24" class="hidden dark:block" />
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
   </header>
-
-  <div class="mx-auto flex w-full max-w-7xl flex-col gap-3 px-2 lg:flex-row">
-    <main class="flex w-full flex-col lg:flex-1">
-      <div class="rounded-lg  bg-gray-100 p-2">
-        <section class="mb-2 p-4">
-          <h1 class="text-4xl font-bold text-sky-500">
+  <main class="w-full">
+    <div class="mx-auto w-full max-w-7xl overflow-hidden rounded-lg bg-gray-200/96 dark:bg-gray-900">
+      <div class="mx-auto grid gap-6 p-4 lg:grid-cols-4">
+        <section class="min-w-0 lg:col-span-3">
+          <h1 class="text-4xl font-bold text-sky-500 dark:text-[#7DD3FC]">
             Portfolio
           </h1>
+
           <p class="mt-2">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos, voluptas.
+            Hier vind je een overzicht van mijn persoonlijke projecten en opdrachten binnen mijn opleiding Systeem- en
+            Netwerkbeheer.
           </p>
+
+          <section>
+            <p id="projecten-melding" role="status" class="p-3">
+              Projecten laden...
+            </p>
+
+            <div id="projecten-lijst" class="grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+
+            <template id="project-kaart">
+              <article class="flex flex-col rounded-lg bg-white dark:bg-gray-800 p-3 shadow-md">
+                <img class="h-40 w-full rounded-lg object-cover" />
+
+                <h2 class="mt-3 text-xl font-bold text-[#023859] dark:text-[#7DD3FC]"></h2>
+                <p class="mb-4 flex-1 text-black dark:text-white"></p>
+                <a class="block rounded-lg bg-sky-600 px-3 py-2 font-bold text-white hover:bg-sky-300 ">
+                  Meer info
+                </a>
+              </article>
+
+            </template>
+          </section>
         </section>
-        <p id="projecten-melding" role="status" class="p-3">Projecten laden...</p>
 
-        <div id="projecten-lijst" class="grid gap-4 md:grid-cols-3"></div>
+        <aside class="w-full rounded-lg lg:shrink-0">
+          <div class="p-2 rounded-lg">
 
-        <template id="project-kaart">
-          <article class="rounded-lg bg-sky-700 p-3 text-white">
-            <img class="h-40 w-full rounded-lg object-cover" />
+            <img src="images/Afbeelding-selfie.webp" alt="Selfie van Anthony Van Heue"
+              class="mb-2 h-45 w-45 rounded-full object-cover mx-auto" />
 
-            <h2 class="mt-3 text-2xl font-bold"></h2>
-            <p class="mt-2"></p>
+            <h2 class="mt-4 text-center text-xl font-bold text-[#1E293B] dark:text-[#7DD3FC]">
+              Anthony Van Heue
+            </h2>
 
-            <a class="mt-3 inline-block rounded-lg bg-sky-500 px-3 py-2 font-bold hover:bg-sky-800">
-              Meer info
-            </a>
-          </article>
-        </template>
-        </section>
+            <p class="mt-1 text-center">
+              Student Systeem- en Netwerkbeheer
+            </p>
+
+            <ul class="mt-6 flex flex-col gap-2">
+
+              <li>
+                <a href="contact.html"
+                  class="block w-full rounded-lg bg-sky-800 px-3 py-2 font-bold text-white hover:bg-sky-300 hover:text-gray-900">
+                  Neem contact op
+                </a>
+              </li>           
+              <li>
+                <a href="https://github.com/Mystirice"
+                  class="block w-full rounded-lg bg-sky-800 px-3 py-2 font-bold text-white hover:bg-sky-300 hover:text-gray-900">
+                  Mijn GitHub
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/anthony-van-heue-689b76455"
+                  class="block w-full rounded-lg bg-sky-800 px-3 py-2 font-bold text-white hover:bg-sky-300 hover:text-gray-900">
+                  Mijn LinkedIn
+                </a>
+              </li>
+
+            </ul>
+          </div>
+        </aside>
       </div>
-    </main>
-    <aside class="w-full rounded-lg border border-gray-200 bg-gray-100 px-3 p-2 lg:w-72 lg:shrink-0">
-      <img src="images/selfie.png" alt="selfie anthony" class="mb-2 h-60 w-60 rounded-full object-cover mx-auto mt-5" />
-      <p class="mt-2 px-2 py-2"></p>
-      <ul class="mt-2 space-y-2 flex flex-col ">
-        <li>
-          <a
-            class="block w-full rounded-lg bg-sky-600 px-3 py-2 font-bold text-white hover:bg-sky-300 text-l font-bold text-gray-500">
-            E-mail: <br />
-            vanheue.anthony@gmail.com
-          </a>
-        </li>
-        <li>
-          <a href="tel:+32488438777"
-            class="block w-full rounded-lg bg-sky-600 px-3 py-2 font-bold text-white hover:bg-sky-300 text-l font-bold text-gray-500">
-            gsm: <br />
-            0488 43 87 77
-          </a>
-        </li>
-        <li>
-          <a href="https://github.com/Mystirice"
-            class="block w-full rounded-lg bg-sky-600 px-3 py-2 font-bold text-white hover:bg-sky-300 text-l font-bold text-gray-500">
-            Mijn GitHub
-          </a>
-        </li>
-      </ul>
-    </aside>
-  </div>
+    </div>
+  </main>
 
-  <footer class="px-2 py-3 mx-auto w-full max-w-7xl">
-    <div>
-      <section class="rounded-lg border border-gray-200 bg-gray-100 p-2 py-3 text-center">
-        &copy; 2026 Anthony Van Heue
-      </section>
+  <footer class=" max-w-7xl py-3 mx-auto w-full ">
+    <div
+      class="flex items-center justify-between gap-3 rounded-lg bg-gray-100 px-3 py-3 dark:bg-gray-900 dark:text-gray-100">
+      <p>
+        &copy; <span data-jaar>2026</span> Anthony Van Heue
+      </p>
+
+      <a href="https://github.com/Mystirice" aria-label="Mijn Github"
+        class="shrink-0 font-semibold text-sky-700 hover:underline dark:text-sky-300">
+        <img src="images/Logo_github.png" alt="donkere logo github" class="block dark:hidden">
+        <img src="images/Logo_github_white.png" alt="lichte logo github" class="hidden dark:block">
+      </a>
     </div>
   </footer>
 </body>
