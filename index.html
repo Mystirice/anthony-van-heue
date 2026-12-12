@@ -8,20 +8,14 @@
   <meta name="description"
     content="Bekijk de homepage van Anthony Van Heue, student aan hogeschool AP Antwerpen in de opleiding Systeem- en Netwerkbeheer" />
 
-  <!-- <link rel="stylesheet" href="CSS/tailwind.css" /> -->
-  <style type="text/tailwindcss">
-    @custom-variant dark (&:where(.dark, .dark *));
-    html {
-      color-scheme: light;
-    }
-    html.dark {
-      color-scheme: dark;
-    }
-  </style>
+  <link rel="stylesheet" href="css/tailwind.css" />
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
   <script defer src="js/script.js"></script>
-  <link rel="stylesheet" href="css/style.css" />
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link rel="icon" type="image/png" href="images/AVH_LOGO.png" />
+
+  <link rel="icon" type="image/webp" href="images/AVH_LOGO.webp" />
 
 
 </head>
@@ -29,7 +23,8 @@
 <body>
   <header>
     <div class="gap-y-4 md:gap-y-0 mx-auto mb-6 flex w-full max-w-7xl flex-wrap items-center justify-between py-2">
-      <a href="index.html" class="w-20 rounded-lg bg-gray-100 hover:bg-gray-400 dark:bg-gray-900 hover:dark:bg-gray-800 ">
+      <a href="index.html"
+        class="w-20 rounded-lg bg-gray-100 hover:bg-gray-400 dark:bg-gray-900 hover:dark:bg-gray-800 ">
         <img src="images/AVH_LOGO.webp" alt="Logo van Anthony Van Heue" />
       </a>
 
@@ -43,45 +38,51 @@
       <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
         <ul class="flex flex-col gap-2 font-bold text-white md:flex-row">
           <li>
-            <a href="index.html" class="block rounded-lg p-2 bg-white text-[#03588C] hover:bg-gray-400 hover:dark:bg-gray-600 dark:bg-gray-900 dark:text-sky-400">Home</a>
+            <a href="index.html"
+              class="block rounded-lg p-2 bg-white text-[#03588C] hover:bg-gray-400 hover:dark:bg-gray-600 dark:bg-gray-900 dark:text-sky-400">Home</a>
           </li>
           <li class="group relative">
-            
+
             <input type="Checkbox" id="portfolio-knop" class="peer sr-only md:hidden">
 
             <label for="portfolio-knop"
-            class="block cursor-pointer rounded-lg p-2 md:hidden group-hover:bg-white group-hover:text-[#03588C] dark:group-hover:bg-gray-900 dark:group-hover:text-sky-400"
-            >
-             Portfolio ▾
+              class="block cursor-pointer rounded-lg p-2 md:hidden group-hover:bg-white group-hover:text-[#03588C] dark:group-hover:bg-gray-900 dark:group-hover:text-sky-400">
+              Portfolio ▾
             </label>
-            
+
             <a href="portfolio.html"
               class="hidden md:block rounded-lg p-2 group-hover:bg-white group-hover:text-[#03588C] dark:group-hover:bg-gray-900 dark:group-hover:text-sky-400">Portfolio</a>
             <ul
               class="hidden max-md:peer-checked:block md:group-hover:block md:group-focus-within:block md:absolute md:left-0 md:top-full md:z-10 min-w-56 rounded-lg bg-white/96 dark:bg-gray-700/96 p-1 text-[#023859] dark:text-white">
               <li>
                 <a href="project-pc.html"
-                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project PC</a>
+                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
+                  PC</a>
               </li>
               <li>
                 <a href="project 2.html"
-                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project 2</a>
+                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
+                  2</a>
               </li>
               <li>
                 <a href="project 3.html"
-                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project 3</a>
+                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
+                  3</a>
               </li>
               <li>
                 <a href="project 4.html"
-                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project 4</a>
+                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
+                  4</a>
               </li>
               <li>
                 <a href="project 5.html"
-                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project 5</a>
+                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
+                  5</a>
               </li>
               <li>
                 <a href="project 6.html"
-                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project 6</a>
+                  class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
+                  6</a>
               </li>
             </ul>
           </li>
@@ -90,9 +91,8 @@
               class="block rounded-lg p-2 hover:bg-white hover:text-[#03588C] dark:hover:bg-gray-900 dark:hover:text-sky-400">Contact</a>
           </li>
           <li>
-            <button id="modus-knop" type="button"
-              aria-label="Wisselen tussen lichte en donkere modus"
-            class="inline-block rounded-lg p-2 hover:bg-gray-700">
+            <button id="modus-knop" type="button" aria-label="Wisselen tussen lichte en donkere modus"
+              class="inline-block rounded-lg p-2 hover:bg-gray-700">
               <img src="images/maan-wit.png" alt="" width="24" height="24" class="block dark:hidden" />
 
               <img src="images/zon-wit.png" alt="" width="24" height="24" class="hidden dark:block" />
@@ -106,7 +106,8 @@
   <main class="w-full">
     <div class="mx-auto w-full max-w-7xl overflow-hidden rounded-lg bg-gray-200/96 dark:bg-gray-900">
       <div class="p-2">
-        <img src="images/Homepage_foto.webp" alt="" class="block h-34 w-full rounded-lg  object-cover md:h-62 shadow-md" />
+        <img src="images/Homepage_foto.webp" alt=""
+          class="block h-34 w-full rounded-lg  object-cover md:h-62 shadow-md" />
       </div>
       <div class="mx-auto grid gap-6 p-4 lg:grid-cols-3 ">
         <section class="grid min-w-0 gap-4 lg:col-span-2">
@@ -121,7 +122,13 @@
               Over mij
             </h2>
             <p class="mt-1">
-              Ik ben 19 jaar en volg het graduaat Systeem- en Netwerkbeheer aan AP Hogeschool Antwerpen. Ik vind het interessant om uit te zoeken hoe computers en netwerken werken, zeker wanneer er iets misloopt en ik zelf de oorzaak kan vinden. Thuis ben ik graag bezig met mijn zelfgebouwde pc. Ik kies zelf mijn onderdelen, sleutel aan mijn instellingen en test wat een upgrade in de praktijk oplevert. Naast mijn interesse in technologie ben ik ook sportief ingesteld. Zo ga ik drie tot vijf keer per week fitnessen, wat mij helpt om discipline en doorzettingsvermogen te ontwikkelen. Later wil ik graag aan de slag in IT-support of systeembeheer.
+              Ik ben 19 jaar en volg het graduaat Systeem- en Netwerkbeheer aan AP Hogeschool Antwerpen. Ik vind het
+              interessant om uit te zoeken hoe computers en netwerken werken, zeker wanneer er iets misloopt en ik zelf
+              de oorzaak kan vinden. Thuis ben ik graag bezig met mijn zelfgebouwde pc. Ik kies zelf mijn onderdelen,
+              sleutel aan mijn instellingen en test wat een upgrade in de praktijk oplevert. Naast mijn interesse in
+              technologie ben ik ook sportief ingesteld. Zo ga ik drie tot vijf keer per week fitnessen, wat mij helpt
+              om discipline en doorzettingsvermogen te ontwikkelen. Later wil ik graag aan de slag in IT-support of
+              systeembeheer.
             </p>
             <h2 class="mt-4 text-xl font-bold text-[#1E293B] dark:text-[#7DD3FC]">Mijn hobby's</h2>
             <p class="mt-1">
@@ -135,8 +142,11 @@
             <h2 class="mt-4 text-xl font-bold text-[#1E293B] dark:text-[#7DD3FC]">
               Technische ervaring
             </h2>
-            <p class="mt-1">Tijdens mijn opleiding doe ik praktische ervaring op met het configureren van netwerken, het beheren van Linux-systemen en het werken met virtuele machines. Daarnaast leer ik websites ontwikkelen met HTML, CSS, Tailwind en JavaScript. Ook buiten mijn opleiding probeer ik mijn technische kennis uit te breiden door zelf problemen op te lossen en nieuwe technologieën uit te proberen.</p>
-          </div>  
+            <p class="mt-1">Tijdens mijn opleiding doe ik praktische ervaring op met het configureren van netwerken, het
+              beheren van Linux-systemen en het werken met virtuele machines. Daarnaast leer ik websites ontwikkelen met
+              HTML, CSS, Tailwind en JavaScript. Ook buiten mijn opleiding probeer ik mijn technische kennis uit te
+              breiden door zelf problemen op te lossen en nieuwe technologieën uit te proberen.</p>
+          </div>
           <div class="border-b border-gray-400 "></div>
           <section class="flex flex-col gap-6">
             <div>
@@ -213,7 +223,7 @@
                   class="block w-full rounded-lg bg-sky-800 px-3 py-2 font-bold text-center text-white hover:bg-sky-300 hover:text-gray-900">
                   Neem contact op
                 </a>
-              </li>           
+              </li>
               <li>
                 <a href="https://github.com/Mystirice"
                   class="block w-full rounded-lg bg-sky-800 px-3 py-2 font-bold text-center text-white hover:bg-sky-300 hover:text-gray-900">
@@ -236,7 +246,7 @@
 
 
 
- <footer class=" max-w-7xl py-3 mx-auto w-full ">
+  <footer class=" max-w-7xl py-3 mx-auto w-full ">
     <div
       class="flex items-center justify-between gap-3 rounded-lg bg-gray-100 px-3 py-3 dark:bg-gray-900 dark:text-gray-100">
       <p>
