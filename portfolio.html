@@ -29,13 +29,15 @@
         <img src="images/AVH_LOGO.webp" alt="Logo van Anthony Van Heue" />
       </a>
 
-      <input type="checkbox" id="portfolio-knop" class="peer sr-only md:hidden"
-  aria-label="Projectenmenu openen of sluiten">
+      
+
+      <input type="checkbox" id="menu-knop" class="peer sr-only md:hidden" aria-label="Navigatiemenu openen of sluiten">
 
       <label for="menu-knop"
         class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 font-bold text-white md:hidden">
         ☰ Menu
       </label>
+
 
       <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
         <ul class="flex flex-col gap-2 font-bold text-white md:flex-row">
@@ -45,7 +47,8 @@
           </li>
           <li class="group relative">
 
-            <input type="Checkbox" id="portfolio-knop" class="peer sr-only md:hidden">
+            <input type="checkbox" id="portfolio-knop" class="peer sr-only md:hidden"
+              aria-label="Projectenmenu openen of sluiten">
 
             <div class="flex items-center justify-between rounded-lg bg-white dark:bg-gray-900 md:hidden">
               <a href="portfolio.html"
@@ -131,9 +134,8 @@
               Projecten laden...
             </p>
 
-            <div id="projecten-lijst"
-  class="grid min-h-screen gap-6 md:grid-cols-2 lg:grid-cols-3 lg:min-h-0">
-</div>
+            <div id="projecten-lijst" class="grid min-h-screen gap-6 md:grid-cols-2 lg:grid-cols-3 lg:min-h-0">
+            </div>
             <noscript>
               <ul class="mt-4 list-disc pl-6">
                 <li><a href="project-pc.html" class="underline">Mijn PC-build</a></li>
@@ -147,7 +149,12 @@
 
             <template id="project-kaart">
               <article class="flex flex-col rounded-lg bg-white dark:bg-gray-800 p-3 shadow-md">
-                <img class="h-40 w-full rounded-lg object-cover" />
+                <figure>
+                  <img class="h-40 w-full rounded-lg object-cover" />
+
+                  <figcaption class="mt-1 text-xs text-gray-600 dark:text-gray-400">
+                  </figcaption>
+                </figure>
 
                 <h2 class="mt-3 text-xl font-bold text-[#023859] dark:text-[#7DD3FC]"></h2>
                 <p class="mb-4 flex-1 text-black dark:text-white"></p>
@@ -163,8 +170,10 @@
         <aside class="w-full rounded-lg lg:shrink-0">
           <div class="p-2 rounded-lg">
 
-            <img src="images/Afbeelding-selfie.webp" alt="Selfie van Anthony Van Heue"
-              class="mb-2 h-45 w-45 rounded-full object-cover mx-auto" />
+            <figure>
+              <img src="images/Afbeelding-selfie.webp" alt="Selfie van Anthony Van Heue"
+                class="mb-2 h-45 w-45 rounded-full object-cover mx-auto" />
+            </figure>
 
             <h2 class="mt-4 text-center text-xl font-bold text-[#1E293B] dark:text-[#7DD3FC]">
               Anthony Van Heue

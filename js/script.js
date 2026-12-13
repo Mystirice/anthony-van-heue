@@ -50,6 +50,13 @@ if (lijst && melding && sjabloon) {
       for (const project of projecten) {
         const kaartje = sjabloon.content.cloneNode(true);
         const afbeelding = kaartje.querySelector("img");
+        const bron = kaartje.querySelector("figcaption");
+
+        if (project.bron) {
+          bron.textContent = `Bron: ${project.bron}`;
+        } else {
+          bron.remove();
+        }
 
         afbeelding.src = project.afbeelding;
         afbeelding.alt = project.alt;
@@ -79,20 +86,20 @@ if (kaartElement && typeof L !== "undefined") {
       '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bijdragers',
   }).addTo(kaart);
   L.circle([51.1305, 4.2915], {
-  color: "#03588C",
-  fillColor: "#7DD3FC",
-  fillOpacity: 0.25,
-  weight: 2,
-  radius: 800
-}).addTo(kaart);
+    color: "#03588C",
+    fillColor: "#7DD3FC",
+    fillOpacity: 0.25,
+    weight: 2,
+    radius: 800
+  }).addTo(kaart);
   const logoMarker = L.icon({
-  iconUrl: "images/AVH_LOGO.webp",
-  iconSize: [60, 60],
-  iconAnchor: [30, 30],
-  popupAnchor: [0, -30]
-});
+    iconUrl: "images/AVH_LOGO.webp",
+    iconSize: [60, 60],
+    iconAnchor: [30, 30],
+    popupAnchor: [0, -30]
+  });
 
-L.marker([51.1305, 4.2915], { icon: logoMarker })
-  .addTo(kaart)
-  .bindPopup("Rupelmonde, België");
+  L.marker([51.1305, 4.2915], { icon: logoMarker })
+    .addTo(kaart)
+    .bindPopup("Rupelmonde, België");
 }
