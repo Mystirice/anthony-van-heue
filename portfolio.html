@@ -15,8 +15,6 @@
   <meta name="description"
     content="Ontdek de persoonlijke projecten en schoolopdrachten van Anthony Van Heue binnen de opleiding Systeem- en Netwerkbeheer aan AP Hogeschool Antwerpen.">
   <link rel="stylesheet" href="css/tailwind.css" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <link rel="canonical" href="https://anthony-van-heue.netlify.app/portfolio">
   <script defer src="js/script.js"></script>
   <link rel="icon" type="image/webp" href="images/AVH_LOGO.webp" />
@@ -31,7 +29,8 @@
         <img src="images/AVH_LOGO.webp" alt="Logo van Anthony Van Heue" />
       </a>
 
-      <input type="checkbox" id="menu-knop" class="peer sr-only" />
+      <input type="checkbox" id="portfolio-knop" class="peer sr-only md:hidden"
+  aria-label="Projectenmenu openen of sluiten">
 
       <label for="menu-knop"
         class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 font-bold text-white md:hidden">
@@ -132,7 +131,9 @@
               Projecten laden...
             </p>
 
-            <div id="projecten-lijst" class="grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+            <div id="projecten-lijst"
+  class="grid min-h-screen gap-6 md:grid-cols-2 lg:grid-cols-3 lg:min-h-0">
+</div>
             <noscript>
               <ul class="mt-4 list-disc pl-6">
                 <li><a href="project-pc.html" class="underline">Mijn PC-build</a></li>

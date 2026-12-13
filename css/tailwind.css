@@ -254,9 +254,6 @@
   .inline-block {
     display: inline-block;
   }
-  .table {
-    display: table;
-  }
   .h-10 {
     height: calc(var(--spacing) * 10);
   }
@@ -271,6 +268,9 @@
   }
   .h-64 {
     height: calc(var(--spacing) * 64);
+  }
+  .min-h-screen {
+    min-height: 100vh;
   }
   .w-10 {
     width: calc(var(--spacing) * 10);
@@ -302,20 +302,14 @@
   .flex-1 {
     flex: 1;
   }
-  .flex-shrink {
-    flex-shrink: 1;
-  }
   .shrink-0 {
     flex-shrink: 0;
-  }
-  .border-collapse {
-    border-collapse: collapse;
   }
   .cursor-pointer {
     cursor: pointer;
   }
-  .resize {
-    resize: both;
+  .list-disc {
+    list-style-type: disc;
   }
   .flex-col {
     flex-direction: column;
@@ -372,9 +366,6 @@
   }
   .bg-gray-100 {
     background-color: var(--color-gray-100);
-  }
-  .bg-gray-200 {
-    background-color: var(--color-gray-200);
   }
   .bg-gray-200\/96 {
     background-color: color-mix(in srgb, oklch(92.8% 0.006 264.531) 96%, transparent);
@@ -439,6 +430,12 @@
   .pb-2 {
     padding-bottom: calc(var(--spacing) * 2);
   }
+  .pb-16 {
+    padding-bottom: calc(var(--spacing) * 16);
+  }
+  .pl-6 {
+    padding-left: calc(var(--spacing) * 6);
+  }
   .text-center {
     text-align: center;
   }
@@ -482,9 +479,6 @@
   .text-black {
     color: var(--color-black);
   }
-  .text-gray-500 {
-    color: var(--color-gray-500);
-  }
   .text-red-700 {
     color: var(--color-red-700);
   }
@@ -503,10 +497,6 @@
   .shadow-md {
     --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
-  }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
   }
   @media (hover: hover) {
     :is(:where(.group):hover .group-hover\:bg-white) {
@@ -540,9 +530,6 @@
     }
     .hover\:text-gray-900:hover {
       color: var(--color-gray-900);
-    }
-    .hover\:text-sky-300:hover {
-      color: var(--color-sky-300);
     }
     .hover\:underline:hover {
       text-decoration-line: underline;
@@ -604,6 +591,9 @@
       border-style: var(--tw-border-style);
       border-width: 0px;
     }
+    .md\:pb-3 {
+      padding-bottom: calc(var(--spacing) * 3);
+    }
     :is(:where(.group):focus-within .md\:group-focus-within\:block) {
       display: block;
     }
@@ -619,6 +609,9 @@
     }
     .lg\:col-span-3 {
       grid-column: span 3 / span 3;
+    }
+    .lg\:min-h-0 {
+      min-height: 0px;
     }
     .lg\:shrink-0 {
       flex-shrink: 0;
