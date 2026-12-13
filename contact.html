@@ -2,7 +2,7 @@
 <html lang="nl-BE">
 
 <head>
-  <meta charset="UTF-8"/>
+  <meta charset="UTF-8" />
   <meta property="og:type" content="website">
   <meta property="og:title" content="Contact | Anthony Van Heue">
   <meta property="og:description"
@@ -46,10 +46,17 @@
 
             <input type="Checkbox" id="portfolio-knop" class="peer sr-only md:hidden">
 
-            <label for="portfolio-knop"
-              class="block cursor-pointer rounded-lg p-2 md:hidden group-hover:bg-white group-hover:text-[#03588C] dark:group-hover:bg-gray-900 dark:group-hover:text-sky-400">
-              Portfolio ▾
-            </label>
+            <div class="flex items-center justify-between md:hidden">
+              <a href="portfolio.html"
+                class="flex-1 rounded-lg p-2 hover:bg-white hover:text-[#03588C] dark:hover:bg-gray-900 dark:hover:text-sky-400">
+                Portfolio
+              </a>
+
+              <label for="portfolio-knop"
+                class="cursor-pointer rounded-lg px-4 py-2 hover:bg-white hover:text-[#03588C] dark:hover:bg-gray-900 dark:hover:text-sky-400">
+                ▾
+              </label>
+            </div>
 
             <a href="portfolio.html"
               class="hidden md:block rounded-lg p-2 group-hover:bg-white group-hover:text-[#03588C] dark:group-hover:bg-gray-900 dark:group-hover:text-sky-400">Portfolio</a>
@@ -216,7 +223,7 @@
       </div>
     </div>
   </main>
-  
+
   <footer class=" max-w-7xl py-3 mx-auto w-full pb-16 md:pb-3 ">
     <div
       class="flex items-center justify-between gap-3 rounded-lg bg-gray-100 px-3 py-3 dark:bg-gray-900 dark:text-gray-100">

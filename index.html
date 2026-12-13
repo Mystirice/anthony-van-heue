@@ -62,10 +62,17 @@
 
             <input type="Checkbox" id="portfolio-knop" class="peer sr-only md:hidden">
 
-            <label for="portfolio-knop"
-              class="block cursor-pointer rounded-lg p-2 md:hidden group-hover:bg-white group-hover:text-[#03588C] dark:group-hover:bg-gray-900 dark:group-hover:text-sky-400">
-              Portfolio ▾
-            </label>
+            <div class="flex items-center justify-between md:hidden">
+              <a href="portfolio.html"
+                class="flex-1 rounded-lg p-2 hover:bg-white hover:text-[#03588C] dark:hover:bg-gray-900 dark:hover:text-sky-400">
+                Portfolio
+              </a>
+
+              <label for="portfolio-knop"
+                class="cursor-pointer rounded-lg px-4 py-2 hover:bg-white hover:text-[#03588C] dark:hover:bg-gray-900 dark:hover:text-sky-400">
+                ▾
+              </label>
+            </div>
 
             <a href="portfolio.html"
               class="hidden md:block rounded-lg p-2 group-hover:bg-white group-hover:text-[#03588C] dark:group-hover:bg-gray-900 dark:group-hover:text-sky-400">Portfolio</a>

@@ -16,8 +16,7 @@
         <div class="gap-y-4 md:gap-y-0 mx-auto mb-6 flex w-full max-w-7xl flex-wrap items-center justify-between py-2">
             <a href="index.html"
                 class="w-20 rounded-lg bg-gray-100 hover:bg-gray-400 dark:bg-gray-900 hover:dark:bg-gray-800 ">
-                <img src="images/AVH_LOGO.webp" width="80" height="80"
-                    alt="Logo van Anthony Van Heue" />
+                <img src="images/AVH_LOGO.webp" width="80" height="80" alt="Logo van Anthony Van Heue" />
             </a>
             <input type="checkbox" id="menu-knop" class="peer sr-only" />
             <label for="menu-knop"
@@ -32,17 +31,23 @@
                     </li>
                     <li class="group relative">
                         <input type="checkbox" id="portfolio-knop" class="peer sr-only md:hidden">
-                        <label for="portfolio-knop"
-                            class="block cursor-pointer rounded-lg p-2 md:hidden group-hover:bg-white group-hover:text-[#03588C] dark:group-hover:bg-gray-900 dark:group-hover:text-sky-400">
-                            Portfolio ▾
-                        </label>
+                        <div class="flex items-center justify-between md:hidden">
+                            <a href="portfolio.html"
+                                class="flex-1 rounded-lg p-2 hover:bg-white hover:text-[#03588C] dark:hover:bg-gray-900 dark:hover:text-sky-400">
+                                Portfolio
+                            </a>
+
+                            <label for="portfolio-knop"
+                                class="cursor-pointer rounded-lg px-4 py-2 hover:bg-white hover:text-[#03588C] dark:hover:bg-gray-900 dark:hover:text-sky-400">
+                                ▾
+                            </label>
+                        </div>
                         <a href="portfolio.html"
                             class="hidden md:block rounded-lg p-2 group-hover:bg-white group-hover:text-[#03588C] dark:group-hover:bg-gray-900 dark:group-hover:text-sky-400">Portfolio</a>
                         <ul
                             class="hidden max-md:peer-checked:block md:group-hover:block md:group-focus-within:block md:absolute md:left-0 md:top-full md:z-10 min-w-56 rounded-lg bg-white/96 dark:bg-gray-700/96 p-1 text-[#023859] dark:text-white">
                             <li class="md:hidden">
-                                <a href="portfolio.html"
-                                    class="block rounded-lg p-2">Alle projecten</a>
+                                <a href="portfolio.html" class="block rounded-lg p-2">Alle projecten</a>
                             </li>
                             <li>
                                 <a href="project-pc.html"
@@ -83,10 +88,8 @@
                     <li>
                         <button id="modus-knop" type="button" aria-label="Wisselen tussen lichte en donkere modus"
                             class="inline-block rounded-lg p-2 hover:bg-gray-700">
-                            <img src="images/maan-wit.png" alt=""
-                                width="24" height="24" class="block dark:hidden" />
-                            <img src="images/zon-wit.png" alt="" width="24"
-                                height="24" class="hidden dark:block" />
+                            <img src="images/maan-wit.png" alt="" width="24" height="24" class="block dark:hidden" />
+                            <img src="images/zon-wit.png" alt="" width="24" height="24" class="hidden dark:block" />
                         </button>
                     </li>
                 </ul>
@@ -106,19 +109,19 @@
         </div>
     </main>
     <footer class=" max-w-7xl py-3 mx-auto w-full pb-16 md:pb-3 ">
-    <div
-      class="flex items-center justify-between gap-3 rounded-lg bg-gray-100 px-3 py-3 dark:bg-gray-900 dark:text-gray-100">
-      <p>
-        &copy; <span data-jaar>2026</span> Anthony Van Heue
-      </p>
-      <a href="https://github.com/Mystirice" aria-label="Mijn GitHub"
-        class="shrink-0 font-semibold text-sky-700 hover:underline dark:text-sky-300" rel="noopener noreferrer"
-        target="_blank">
-        <img src="images/Logo_github.png" alt="" width="32" height="32" class="block dark:hidden">
-        <img src="images/Logo_github_white.png" alt="" width="32" height="32" class="hidden dark:block">
-      </a>
-    </div>
-  </footer>
+        <div
+            class="flex items-center justify-between gap-3 rounded-lg bg-gray-100 px-3 py-3 dark:bg-gray-900 dark:text-gray-100">
+            <p>
+                &copy; <span data-jaar>2026</span> Anthony Van Heue
+            </p>
+            <a href="https://github.com/Mystirice" aria-label="Mijn GitHub"
+                class="shrink-0 font-semibold text-sky-700 hover:underline dark:text-sky-300" rel="noopener noreferrer"
+                target="_blank">
+                <img src="images/Logo_github.png" alt="" width="32" height="32" class="block dark:hidden">
+                <img src="images/Logo_github_white.png" alt="" width="32" height="32" class="hidden dark:block">
+            </a>
+        </div>
+    </footer>
 </body>
 
 </html>

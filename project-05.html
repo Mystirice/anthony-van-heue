@@ -2,10 +2,11 @@
 <html lang="nl-BE">
 
 <head>
-  <meta charset="UTF-8"/>
+  <meta charset="UTF-8" />
   <meta property="og:type" content="website">
   <meta property="og:title" content="Project 5 | Anthony Van Heue">
-  <meta property="og:description" content="Dit project is momenteel in voorbereiding. Binnenkort vind je hier meer informatie.">
+  <meta property="og:description"
+    content="Dit project is momenteel in voorbereiding. Binnenkort vind je hier meer informatie.">
   <meta property="og:url" content="https://anthony-van-heue.netlify.app/project-05">
   <meta property="og:image" content="https://anthony-van-heue.netlify.app/images/AVH_LOGO.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -18,7 +19,7 @@
   <link rel="canonical" href="https://anthony-van-heue.netlify.app/project-05">
   <script defer src="js/script.js"></script>
   <link rel="icon" type="image/webp" href="images/AVH_LOGO.webp" />
-<script type="application/ld+json">
+  <script type="application/ld+json">
   {
       "@context": "https://schema.org",
       "@type": "CreativeWork",
@@ -58,10 +59,17 @@
 
             <input type="Checkbox" id="portfolio-knop" class="peer sr-only md:hidden">
 
-            <label for="portfolio-knop"
-              class="block cursor-pointer rounded-lg p-2 md:hidden bg-white text-[#03588C] hover:bg-gray-400 dark:hover:bg-gray-600 dark:bg-gray-900 dark:text-sky-400">
-              Portfolio ▾
-            </label>
+            <div class="flex items-center justify-between rounded-lg bg-white dark:bg-gray-900 md:hidden">
+              <a href="portfolio.html"
+                class="flex-1 rounded-lg p-2 text-[#03588C] hover:bg-gray-400 dark:text-sky-400 dark:hover:bg-gray-600">
+                Portfolio
+              </a>
+
+              <label for="portfolio-knop"
+                class="cursor-pointer rounded-lg px-4 py-2 text-[#03588C] hover:bg-gray-400 dark:text-sky-400 dark:hover:bg-gray-600">
+                ▾
+              </label>
+            </div>
 
             <a href="portfolio.html" aria-current="page"
               class="hidden md:block rounded-lg p-2 bg-white text-[#03588C] hover:bg-gray-400 dark:hover:bg-gray-600 dark:bg-gray-900 dark:text-sky-400">
@@ -156,8 +164,7 @@
           <div class="border border-gray-200 p-2 rounded-lg md:border-0 lg:p-0">
             <h2 class=" text-4xl font-bold text-sky-500">Specificaties:</h2>
             <ul class="mt-4 flex flex-col gap-2">
-              <li
-                class="flex items-center gap-3 w-full rounded-lg bg-sky-800 px-3 py-2 text-white hover:bg-sky-300">
+              <li class="flex items-center gap-3 w-full rounded-lg bg-sky-800 px-3 py-2 text-white hover:bg-sky-300">
                 <img src="images/Placeholder.webp" alt="icoon" class="rounded-lg w-10 ">
                 <p>####</p>
               </li>
