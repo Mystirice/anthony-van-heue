@@ -2,20 +2,25 @@
 <html lang="nl-BE">
 
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8"/>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mijn projecten | Anthony Van Heue">
+  <meta property="og:description"
+    content="Bekijk mijn projecten rond hardware, systeembeheer, netwerken en webtechnologie.">
+  <meta property="og:url" content="https://anthony-van-heue.netlify.app/portfolio">
+  <meta property="og:image" content="https://anthony-van-heue.netlify.app/images/delen.jpg">
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>portfolio | Anthony Van Heue</title>
   <meta name="description"
     content="Ontdek de persoonlijke projecten en schoolopdrachten van Anthony Van Heue binnen de opleiding Systeem- en Netwerkbeheer aan AP Hogeschool Antwerpen.">
-
   <link rel="stylesheet" href="css/tailwind.css" />
-
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-
+  <link rel="canonical" href="https://anthony-van-heue.netlify.app/portfolio">
   <script defer src="js/script.js"></script>
-
   <link rel="icon" type="image/webp" href="images/AVH_LOGO.webp" />
+
 </head>
 
 <body>
@@ -60,27 +65,27 @@
                   PC</a>
               </li>
               <li>
-                <a href="project 2.html"
+                <a href="project-02.html"
                   class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
                   2</a>
               </li>
               <li>
-                <a href="project 3.html"
+                <a href="project-03.html"
                   class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
                   3</a>
               </li>
               <li>
-                <a href="project 4.html"
+                <a href="project-04.html"
                   class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
                   4</a>
               </li>
               <li>
-                <a href="project 5.html"
+                <a href="project-05.html"
                   class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
                   5</a>
               </li>
               <li>
-                <a href="project 6.html"
+                <a href="project-06.html"
                   class="block p-2 rounded-lg hover:bg-gray-200 hover:text-[#03588C] dark:hover:bg-gray-600 dark:hover:text-sky-400">Project
                   6</a>
               </li>
@@ -121,6 +126,16 @@
             </p>
 
             <div id="projecten-lijst" class="grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+            <noscript>
+              <ul class="mt-4 list-disc pl-6">
+                <li><a href="project-pc.html" class="underline">Mijn PC-build</a></li>
+                <li><a href="project-02.html" class="underline">Project 2</a></li>
+                <li><a href="project-03.html" class="underline">Project 3</a></li>
+                <li><a href="project-04.html" class="underline">Project 4</a></li>
+                <li><a href="project-05.html" class="underline">Project 5</a></li>
+                <li><a href="project-06.html" class="underline">Project 6</a></li>
+              </ul>
+            </noscript>
 
             <template id="project-kaart">
               <article class="flex flex-col rounded-lg bg-white dark:bg-gray-800 p-3 shadow-md">
@@ -181,7 +196,7 @@
     </div>
   </main>
 
- <footer class=" max-w-7xl py-3 mx-auto w-full ">
+  <footer class=" max-w-7xl py-3 mx-auto w-full ">
     <div
       class="flex items-center justify-between gap-3 rounded-lg bg-gray-100 px-3 py-3 dark:bg-gray-900 dark:text-gray-100">
       <p>
@@ -190,10 +205,8 @@
       <a href="https://github.com/Mystirice" aria-label="Mijn GitHub"
         class="shrink-0 font-semibold text-sky-700 hover:underline dark:text-sky-300" rel="noopener noreferrer"
         target="_blank">
-        <img src="images/Logo_github.png" alt="" width="32" height="32"
-          class="block dark:hidden">
-        <img src="images/Logo_github_white.png" alt="" width="32"
-          height="32" class="hidden dark:block">
+        <img src="images/Logo_github.png" alt="" width="32" height="32" class="block dark:hidden">
+        <img src="images/Logo_github_white.png" alt="" width="32" height="32" class="hidden dark:block">
       </a>
     </div>
   </footer>

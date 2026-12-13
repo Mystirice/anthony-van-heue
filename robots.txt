@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anthony-van-heue.netlify.app/sitemap.xml
